@@ -34,6 +34,16 @@
       <h2>Proyectos</h2>
       <div>
         <div class="job">
+          <div class="t"><b>FAN</b><span>2026</span></div>
+          <div class="k">Plataforma de agentes autónomos 24/7 sobre free tiers · Python, SQLite, systemd, MCP, Raspberry Pi</div>
+          <ul><li>Runtime con cuotas por proveedor, cola de trabajos con recuperación, presupuesto y anti-loops, y cuatro agentes (scout, engineer, archivist, auditor) sobre el mismo núcleo.</li><li>Corre en una Raspberry Pi 3B+ con panel HDMI, backups cifrados y despliegue con rollback. Cada componente se declara terminado solo si tiene pruebas que lo demuestran.</li></ul>
+        </div>
+        <div class="job">
+          <div class="t"><b>gowii</b><span>2026</span></div>
+          <div class="k">Emulador de Nintendo Wii · Zig 0.16, sin dependencias externas</div>
+          <ul><li>CPU PowerPC 750CL completa, bus y hardware, rasterizador GX por software con TEV, y lectura de discos RVZ reales.</li><li>Mario Kart Wii arranca de un disco real hasta el menú de derrape con un Wii Remote virtual. 198 tests.</li></ul>
+        </div>
+        <div class="job">
           <div class="t"><b>Player</b><span>2026</span></div>
           <div class="k">Reproductor de música para Android · Kotlin, Jetpack Compose, Media3, Room</div>
           <ul><li>App nativa sin cuentas ni nube: letras sincronizadas, monitor web por QR, Android Auto, widget y ecualizador.</li><li>v1.6.1 estable, con tests de UI, servicio y base de datos, y CI que firma los releases. Sitio propio en player.danzuniga.xyz.</li></ul>
@@ -42,16 +52,6 @@
           <div class="t"><b>gocraft</b><span>2026</span></div>
           <div class="k">Cliente y servidor de Minecraft Java 1.8.9 · Go, OpenGL 3.3, GLFW</div>
           <ul><li>Reimplementación del cliente (protocolo 47) con servidor compatible; corre en Linux y Windows, con modo PvP de reglas 1.8.</li><li>Sin recursos de Mojang. Fidelidad con vanilla fijada con pruebas que reproducen paquetes contra el cliente.</li></ul>
-        </div>
-        <div class="job">
-          <div class="t"><b>editor</b><span>2026</span></div>
-          <div class="k">Editor de video manejado por LLM · Python, MCP, MLT, FFmpeg, Docker</div>
-          <ul><li>Editor no lineal sin interfaz que un LLM maneja completo vía un servidor MCP: cortes, transiciones, subtítulos y 15 plantillas.</li><li>Dockerizado con hardening real (path fencing, límites de recursos, non-root) y tests e2e con Playwright.</li></ul>
-        </div>
-        <div class="job">
-          <div class="t"><b>harness</b><span>2026</span></div>
-          <div class="k">Herramienta de desarrollo personal · TypeScript, Node.js, Claude Code</div>
-          <ul><li>CLI que orquesta agentes de código con un ciclo de verificación: plan, ejecución paso a paso, tests del repo, reparación y reporte.</li><li>TUI de tres paneles, roles planner/worker/reviewer, sandboxing por lista de comandos y revisión con hallazgos auditables.</li></ul>
         </div>
         <div class="job">
           <div class="t"><b>zwm</b><span>2026</span></div>
