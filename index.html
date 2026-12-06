@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Daniel Zúñiga · Software &amp; Infrastructure</title>
-<meta name="description" content="Daniel Zúñiga, autodidacta colombiano. Herramientas de infraestructura, automatización y apps nativas: Player, gocraft, zwm, editor y harness.">
+<meta name="description" content="Daniel Zúñiga, autodidacta colombiano. Herramientas de infraestructura, automatización y apps nativas: FAN, gowii, Player, gocraft y zwm.">
 <link rel="canonical" href="https://danzuniga.xyz/">
 <link rel="alternate" hreflang="es" href="https://danzuniga.xyz/">
 <link rel="alternate" hreflang="en" href="https://danzuniga.xyz/en/">
@@ -70,7 +70,25 @@
 
       <div class="row">
         <div class="main">
-          <h3 class="ss"><i>1.1</i>Player</h3>
+          <h3 class="ss"><i>1.1</i>FAN</h3>
+          <p>Plataforma de agentes autónomos 24/7 sobre free tiers de inferencia. Cuotas por proveedor, cola de trabajos con recuperación, presupuesto y anti-loops, y cuatro agentes sobre el mismo núcleo. Corre en una Raspberry Pi 3B+ con panel HDMI y backups cifrados. Un componente solo cuenta como terminado si hay pruebas que lo demuestran.</p>
+          <p class="kw"><b>Palabras clave:</b> Python, SQLite, systemd, MCP, Raspberry Pi.</p>
+        </div>
+        <aside class="mn"><p><b>Estado</b><br>privado</p></aside>
+      </div>
+
+      <div class="row">
+        <div class="main">
+          <h3 class="ss"><i>1.2</i>gowii</h3>
+          <p>Emulador de Nintendo Wii en Zig, sin dependencias externas. CPU PowerPC completa y un rasterizador GX por software; Mario Kart Wii arranca de un disco real hasta el menú de derrape con un Wii Remote virtual. 198 tests.</p>
+          <p class="kw"><b>Palabras clave:</b> Zig, PowerPC, GX, RVZ.</p>
+        </div>
+        <aside class="mn"><p><b>Estado</b><br>en desarrollo · privado</p></aside>
+      </div>
+
+      <div class="row">
+        <div class="main">
+          <h3 class="ss"><i>1.3</i>Player</h3>
           <p>Reproductor de música nativo para Android, sin cuentas ni nube. Letras sincronizadas, terminal con autocompletado, monitor web por QR, Android Auto y widget. Versión 1.6.1 estable, con tests de UI, servicio y base de datos, y CI que firma los releases.</p>
           <p class="kw"><b>Palabras clave:</b> Kotlin, Jetpack Compose, Media3, Room.</p>
         </div>
@@ -79,16 +97,7 @@
 
       <div class="row">
         <div class="main">
-          <h3 class="ss"><i>1.2</i>zwm</h3>
-          <p>Gestor de ventanas en mosaico para X11, escrito en Zig. Barra superior, panel lateral con calendario, música y notificaciones, lanzador con calculadora y pantalla de bloqueo con PAM.</p>
-          <p class="kw"><b>Palabras clave:</b> Zig, X11, PAM, Spotify Connect.</p>
-        </div>
-        <aside class="mn"><p><b>Estado</b><br>privado</p></aside>
-      </div>
-
-      <div class="row">
-        <div class="main">
-          <h3 class="ss"><i>1.3</i>gocraft</h3>
+          <h3 class="ss"><i>1.4</i>gocraft</h3>
           <p>Cliente y servidor de Minecraft Java 1.8.9 (protocolo 47) en Go. Corre en Linux y Windows, renderiza con OpenGL 3.3 e incluye un modo PvP con reglas de clicks de 1.8. No trae recursos de Mojang, y su fidelidad con vanilla está fijada con pruebas que reproducen paquetes contra el cliente.</p>
           <p class="kw"><b>Palabras clave:</b> Go, OpenGL 3.3, GLFW, protocolo 47.</p>
         </div>
@@ -97,21 +106,13 @@
 
       <div class="row">
         <div class="main">
-          <h3 class="ss"><i>1.4</i>editor</h3>
-          <p>Editor de video no lineal sin interfaz: un LLM lo maneja completo vía un servidor MCP. Motor MLT + FFmpeg con cortes, transiciones, subtítulos y 15 plantillas visuales. Corre como app web o como servidor MCP, dockerizado con <i>hardening</i> real y tests e2e con Playwright.</p>
-          <p class="kw"><b>Palabras clave:</b> Python, MCP, MLT, FFmpeg, Docker.</p>
-        </div>
-        <aside class="mn"><p><b>Estado</b><br>activo</p><p><b>Ver</b><br><a class="cite" href="#r5">[5]</a> repositorio</p></aside>
-      </div>
-
-      <div class="row">
-        <div class="main">
-          <h3 class="ss"><i>1.5</i>harness</h3>
-          <p>Herramienta de desarrollo personal: una CLI que orquesta agentes de código sobre repositorios reales con un ciclo de verificación. Planifica, ejecuta paso a paso, verifica con los tests del propio repo, repara y reporta. «El modelo dice que terminó» no cuenta como evidencia.</p>
-          <p class="kw"><b>Palabras clave:</b> TypeScript, Node.js, Claude Code.</p>
+          <h3 class="ss"><i>1.5</i>zwm</h3>
+          <p>Gestor de ventanas en mosaico para X11, escrito en Zig. Barra superior, panel lateral con calendario, música y notificaciones, lanzador con calculadora y pantalla de bloqueo con PAM.</p>
+          <p class="kw"><b>Palabras clave:</b> Zig, X11, PAM, Spotify Connect.</p>
         </div>
         <aside class="mn"><p><b>Estado</b><br>privado</p></aside>
       </div>
+
     </section>
 
     <section id="trabajo">
@@ -156,7 +157,7 @@
       <div class="row"><div class="main">
         <h2 class="s"><i>5</i>Contacto</h2>
         <p class="hello">Hablemos<span>.</span></p>
-        <p>Disponible para colaborar en infraestructura, automatización o apps nativas. Escríbeme a <a href="mailto:danielzunigazb@gmail.com">danielzunigazb@gmail.com</a>, revisa mi código en <a href="https://github.com/danielzunigazb">github.com/danielzunigazb</a> <a class="cite" href="#r6">[6]</a> o descarga mi <a href="/cv/">cv</a> <a class="cite" href="#r7">[7]</a>. Esto es una selección; hay más en GitHub.</p>
+        <p>Disponible para colaborar en infraestructura, automatización o apps nativas. Escríbeme a <a href="mailto:danielzunigazb@gmail.com">danielzunigazb@gmail.com</a>, revisa mi código en <a href="https://github.com/danielzunigazb">github.com/danielzunigazb</a> <a class="cite" href="#r5">[5]</a> o descarga mi <a href="/cv/">cv</a> <a class="cite" href="#r6">[6]</a>. Esto es una selección; hay más en GitHub.</p>
       </div><aside class="mn"></aside></div>
     </section>
 
@@ -168,9 +169,8 @@
           <li id="r2"><span class="k">[2]</span><span>D. Zúñiga. <i>Player</i>, sitio del proyecto. <span class="u"><a href="https://player.danzuniga.xyz" target="_blank" rel="noopener">player.danzuniga.xyz</a></span></span></li>
           <li id="r3"><span class="k">[3]</span><span>D. Zúñiga. <i>Player</i>, última versión (apk). <span class="u"><a href="https://github.com/danielzunigazb/player/releases/latest" target="_blank" rel="noopener">github.com/danielzunigazb/player/releases/latest</a></span></span></li>
           <li id="r4"><span class="k">[4]</span><span>D. Zúñiga. <i>gocraft</i>. Cliente y servidor de Minecraft Java 1.8.9 en Go. 2026. <span class="u"><a href="https://github.com/danielzunigazb/gocraft" target="_blank" rel="noopener">github.com/danielzunigazb/gocraft</a></span></span></li>
-          <li id="r5"><span class="k">[5]</span><span>D. Zúñiga. <i>editor</i>. Editor de video manejado por un LLM vía MCP. 2026. <span class="u"><a href="https://github.com/danielzunigazb/editor" target="_blank" rel="noopener">github.com/danielzunigazb/editor</a></span></span></li>
-          <li id="r6"><span class="k">[6]</span><span>Daniel Zúñiga en GitHub. <span class="u"><a href="https://github.com/danielzunigazb" target="_blank" rel="noopener">github.com/danielzunigazb</a></span></span></li>
-          <li id="r7"><span class="k">[7]</span><span>D. Zúñiga. <i>Currículum técnico</i>. <span class="u"><a href="/cv/">danzuniga.xyz/cv</a></span></span></li>
+          <li id="r5"><span class="k">[5]</span><span>Daniel Zúñiga en GitHub. <span class="u"><a href="https://github.com/danielzunigazb" target="_blank" rel="noopener">github.com/danielzunigazb</a></span></span></li>
+          <li id="r6"><span class="k">[6]</span><span>D. Zúñiga. <i>Currículum técnico</i>. <span class="u"><a href="/cv/">danzuniga.xyz/cv</a></span></span></li>
         </ol>
       </div><aside class="mn"></aside></div>
     </section>
